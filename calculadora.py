@@ -14,8 +14,19 @@ Ingresa la opcion que desees: """))
                 break
                 exit()
             elif opcion == 1:
+                print("Suma")
                 x,y = float(input("Numero 1: ")), float(input("Numero 2: "))
                 print(f"El resultado es {suma(x,y)}")
+            elif opcion == 2:
+                print("Resta")
+                x,y = float(input("Numero 1: ")), float(input("Numero 2: "))
+                print(f"El resultado es {resta(x,y)}")
+            elif opcion == 3:
+                x,y = float(input("Numero 1: ")), float(input("Numero 2: "))
+                print(f"El resultado es {multiplicacion(x,y)}")
+            elif opcion == 4:
+                x,y = float(input("Numero 1: ")), float(input("Numero 2: "))
+                print(f"El resultado es {division(x,y)}")
             elif opcion < 0  or opcion > 4:
                 print("Opcion fuera de rango")
         except ValueError:
@@ -35,4 +46,5 @@ def division(x,y):
         return x / y
     except ZeroDivisionError:
         print("No se puede dividir por cero")
+        return None
 Menu()
