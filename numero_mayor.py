@@ -1,10 +1,10 @@
 #Solicicitar 5 numeros y determinar cual es mayor sin usar max()
 numeros = []
-while True:
+for i in range (5):
     try:
-        n = int(input("Ingresa un numero o 000 para sair: "))
+        n = int(input(f"Ingresa el numero {i + 1}: "))
         numeros.append(n)
-        if n == "000":
+        if n == 0:
             print("Saliendo del programa...")
             break
         elif n == -0:
@@ -16,4 +16,5 @@ while True:
         print("El numero mayor es:", mayor)
         print(numeros)
     except ValueError:
-        print("Ingresa un valor numerico")
+        print("Valor invalido, se usara 0")
+        numeros.append(0)
