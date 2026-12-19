@@ -1,5 +1,16 @@
 #Dada una lista de numeros crear una lista sin elementos duplicados
-numeros = [1, 2, 6, 1, 3, 2, 4, 5, 1, 6 ,4 , 2 , 9 , 8 ,7 ,4 ,2 , 1,3 ,4 , 5, 6,7]
-sin_duplicar = list(set(numeros)) #lo que aca hace set es convertir la lista en un conjunto de elementos unicos
-print(sin_duplicar)
+import sys
+numeros = []
+def fun(n):
+    sin_duplicados = list(set(numeros))
+    return sin_duplicados
+while True:
+    try:
+        n = int(input(f"Ingresa un numero o -1 para terminar: "))
+        numeros.append(n)
+        if n < 0:
+            print("Sin duplicados: ",fun(numeros))
+            break
+    except ValueError:
+        print("Ingresa un valor valido")
 
